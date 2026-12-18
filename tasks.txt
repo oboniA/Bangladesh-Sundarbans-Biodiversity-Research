@@ -1,0 +1,13 @@
+Completed so far
+-  Created  project folder and subfolders.
+-  Installed Python libraries.
+-  Created a Python virtual environment (.venv).
+-  Set up the project in VS Code.
+-  Created docs/research_design.md.
+-  Defined a preliminary research question and objectives.
+-  Identified potential datasets and sources.
+-  Created a custom study-area polygon for the Sundarbans.
+-  Successfully downloaded biodiversity occurrence data from GBIF.
+-  Created and ran src/inspect_gbif.py.
+-  Examined the dataset's initial quality and structure.
+-  Created and ran src/gbif_quality_audit.py.
