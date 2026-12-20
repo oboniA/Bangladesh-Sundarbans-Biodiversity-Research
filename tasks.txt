@@ -11,3 +11,5 @@ Completed so far
 -  Created and ran src/inspect_gbif.py.
 -  Examined the dataset's initial quality and structure.
 -  Created and ran src/gbif_quality_audit.py.
+-  Investigating data sources and reliability: run check_dataset_metadata.py
+

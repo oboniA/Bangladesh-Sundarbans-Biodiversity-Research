@@ -1,9 +1,22 @@
+# RUN: python src/gbif_quality_audit.py
+
+# Exploratory data-quality assessment
+# examined overall data quality
+# 1. Record types
+# 2. Taxonomic ranks
+# 3. Species-level identification
+# 4. Dataset contributions
+# 5. Record type by taxonomic rank
+# 6. Taxonomic group distribution
+# 7. Spatial and temporal coverage
+
 
 from pathlib import Path
 import pandas as pd
 
 PROJECT_DIR = Path(__file__).resolve().parents[1]
 RAW_DIR = PROJECT_DIR / "data" / "rawdata"
+
 OUTPUT_DIR = PROJECT_DIR / "outputs" / "tables"
 
 FILE_PATH = RAW_DIR / "GBIF_data.csv"
